@@ -1,7 +1,7 @@
 # Luis Carlos Orozco — Personal Website
 Source code for my personal website, built with Quarto and
 deployed via GitHub Pages.
-**Live site:** https://lcorozco.github.io
+**Live site:** https://runner76.github.io
 ## Built with
 - [Quarto](https://quarto.org)
 - GitHub Pages
