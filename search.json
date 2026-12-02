@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Luis Carlos Orozco",
+    "section": "",
+    "text": "Graduate student in the Economics program at UTEP, studying Machine Learning and Data Science applications onto Finance. ## CV Download full CV (PDF) Education - M.S. Economics, The University of Texas at El Paso (expected 2027) - B.A. Economics, The University of Texas at Austin (2019\nExperience - Systems Test Engineer, Symbotic, 2024-2026 - Automation Test Engineer, Fujifilm, 2021-2024 - ## Research interests My research interests center on stock market volatility, option pricing, stock warrants, particularly forecasting companies performance efficiently without trusting underlying management. Specifically on Finance, interested in running Montecarlo simulations with processes such as GARCH, Geometric-Brownian motion, and the Heston stochastic-volatility models. ## Skills - Python (pandas, statsmodels) - R / Stata - Time series forecasting ## Contact Email: lc-orozco@outlook.com LinkedIn: linkedin.com/in/lcorozco · GitHub: github.com/runner76 — title: “Research Project” — ## Overview I am developing a time series forecasting project on forecasting GameStop’s stock price development by the Second Fiscal Quarter, as part of ECON-5371. A full description, methodology, and results will be posted here as the project develops. ## Status Proposal stage — details forthcoming."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]
